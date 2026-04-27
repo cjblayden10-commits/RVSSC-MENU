@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JIN-JINBA Tuckshop</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f4f6fb;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(135deg, #001f54, #007BFF, orange);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 3.5em;
+    margin: 0;
+    letter-spacing: 3px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: orange;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+/* GRID */
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card h3 {
+    color: #001f54;
+    border-bottom: 2px solid orange;
+    padding-bottom: 5px;
+}
+
+.item {
+    display: flex;
+    justify-content: space-between;
+    margin: 6px 0;
+}
+
+.price {
+    color: #007BFF;
+    font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+    background: #001f54;
+    color: white;
+    padding: 30px;
+    font-size: 0.9em;
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+    <h1>JIN-JINBA</h1>
+    <p>Ripley Valley State Secondary College Tuckshop</p>
+    <a class="btn" href="https://secure.mystudentaccount.com.au" target="_blank">
+        Order Online (MSA)
+    </a>
+</div>
+
+<div class="container">
+<div class="menu-grid">
+
+<!-- HOT FOOD -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1604908176997-431ae90b7e75">
+<div class="card-content">
+<h3>Hot Meals</h3>
+
+<div class="item"><span>Honey Soy Chicken Noodles</span><span class="price">$5.00</span></div>
+<div class="item"><span>Loaded Roast Potatoes</span><span class="price">$5.00</span></div>
+<div class="item"><span>Bacon & Cheese Stuffed Potato</span><span class="price">$5.00</span></div>
+<div class="item"><span>Bolognese Stuffed Potato</span><span class="price">$5.00</span></div>
+<div class="item"><span>Vegetarian Stuffed Potato</span><span class="price">$5.00</span></div>
+<div class="item"><span>Vegetarian Fried Rice</span><span class="price">$4.00</span></div>
+<div class="item"><span>Fried Rice</span><span class="price">$4.50</span></div>
+<div class="item"><span>Beef Burrito</span><span class="price">$5.00</span></div>
+<div class="item"><span>Chicken Burrito</span><span class="price">$5.00</span></div>
+<div class="item"><span>Bacon & Egg Roll</span><span class="price">$5.00</span></div>
+
+</div>
+</div>
+
+<!-- PIZZA -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1594007654729-407eedc4be65">
+<div class="card-content">
+<h3>Pizzas</h3>
+
+<div class="item"><span>BBQ Chicken Pizza</span><span class="price">$5.00</span></div>
+<div class="item"><span>Butter Chicken Pizza</span><span class="price">$5.00</span></div>
+<div class="item"><span>Ham & Cheese Pizza</span><span class="price">$5.00</span></div>
+<div class="item"><span>Meat Lovers Pizza</span><span class="price">$5.00</span></div>
+<div class="item"><span>Cheese Pizza</span><span class="price">$5.00</span></div>
+<div class="item"><span>Vegetarian Pizza</span><span class="price">$5.00</span></div>
+
+</div>
+</div>
+
+<!-- SALADS -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1546069901-eacef0df6022">
+<div class="card-content">
+<h3>Salads</h3>
+
+<div class="item"><span>Ham Salad</span><span class="price">$5.00</span></div>
+<div class="item"><span>Tandoori Chicken Salad</span><span class="price">$5.00</span></div>
+<div class="item"><span>Chicken Caesar Salad</span><span class="price">$5.00</span></div>
+<div class="item"><span>Caesar Salad</span><span class="price">$5.00</span></div>
+<div class="item"><span>Chicken Salad</span><span class="price">$5.00</span></div>
+<div class="item"><span>Green Seasonal Salad</span><span class="price">$5.00</span></div>
+
+</div>
+</div>
+
+<!-- SNACKS -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1585238342028-78d387f4a707">
+<div class="card-content">
+<h3>Snacks & Sides</h3>
+
+<div class="item"><span>Garlic Bread</span><span class="price">$2.50</span></div>
+<div class="item"><span>Assorted Chips</span><span class="price">$2.00</span></div>
+<div class="item"><span>Seaweed</span><span class="price">$1.50</span></div>
+<div class="item"><span>Banana Bread</span><span class="price">$2.75</span></div>
+<div class="item"><span>Cheese & Crackers</span><span class="price">$2.50</span></div>
+<div class="item"><span>Yoghurt Cup</span><span class="price">$3.00</span></div>
+<div class="item"><span>Fruit Cup</span><span class="price">$3.00</span></div>
+<div class="item"><span>Mini Muffins</span><span class="price">$1.00</span></div>
+
+</div>
+</div>
+
+</div>
+</div>
+
+<footer>
+<p>* Morning teas, lunches, afternoon teas, sweet, savoury, hot and cold. We can accommodate all dietary requirements too. Check out our menu or email Claire at cheff23@eq.edu.au for more information. Or by coming into the tuckshop in the morning before school</p>
+
+<p>* Ripley Valley State Secondary College uses an online ordering and Cashless Purchasing system. This service called My Student Account (MSA). The service enables secure cashless purchases at the school’s tuckshop. https://secure.mystudentaccount.com.au</p>
+
+<p>* All allergies can be accommodated for, please see chef Claire at the canteen click and collect window in the morning to order any food with allergies requirements.</p>
+</footer>
+
+</body>
+</html>
